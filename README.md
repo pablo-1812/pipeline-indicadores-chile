@@ -1,4 +1,8 @@
-# Pipeline de indicadores económicos de Chile
+# Proyecto 2: Pipeline de indicadores económicos de Chile
+
+> Parte de un portafolio de 3 proyectos de datos: **1** análisis de titulados de informática · **2** este pipeline · **3** [modelo de predicción del dólar](https://github.com/pablo-1812/prediccion-dolar-chile), que usa estos datos.
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pablo-1812/pipeline-indicadores-chile/blob/main/notebooks/pipeline_indicadores.ipynb) ← recorrido paso a paso en un notebook
 
 Un programa que cada día descarga el dólar, la UF, la UTM, el IPC y el euro desde una API pública, los guarda en una base de datos SQLite y los muestra en un dashboard. Corre solo con GitHub Actions: nadie lo ejecuta a mano.
 
@@ -24,6 +28,7 @@ app.py (Streamlit) ──► gráficos, variación, volatilidad y comparación b
 | `actualizar.py` | Script que une todo. Si un indicador falla, sigue con los demás y termina con error para que la Action avise. |
 | `app.py` | Dashboard en Streamlit. |
 | `.github/workflows/actualizar.yml` | Ejecuta `actualizar.py` cada día y guarda los datos nuevos en el repositorio. |
+| `notebooks/` | `pipeline_indicadores.ipynb`: recorrido paso a paso, para abrir en Colab. |
 | `tests/` | 17 pruebas con una API simulada (no usan internet). |
 
 ## Datos
